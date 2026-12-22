@@ -149,8 +149,3 @@ Our machine vision specialists can help with component selection, compatibility 
 
 
 ➡️ [Contact VA Imaging](https://va-imaging.com/pages/contact)
-
-
-
----
-
