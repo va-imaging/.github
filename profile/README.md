@@ -154,14 +154,3 @@ Our machine vision specialists can help with component selection, compatibility 
 
 ---
 
-
-
-## About VA Imaging
-
-
-
-VA Imaging supplies machine vision components to machine builders, system integrators, OEMs, engineers and researchers worldwide.
-
-
-
-Our portfolio covers industrial cameras, machine vision lenses, lighting, camera enclosures, software and imaging accessories for applications including automation, inspection, robotics, measurement and industrial image processing.
