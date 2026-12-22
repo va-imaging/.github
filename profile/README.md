@@ -1,11 +1,5 @@
 <p align="center">
-
-  <a href="https://va-imaging.com/">
-
-    <img src="./profile/va-imaging-logo.png" alt="VA Imaging" width="280">
-
-  </a>
-
+  <img src="./va-imaging-logo.png" alt="VA Imaging" width="280">
 </p>
 
 
